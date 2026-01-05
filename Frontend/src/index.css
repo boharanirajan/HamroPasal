@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+
+body{
+  @apply bg-stone-100;
+}
+ /* usertable */
+ .usertable {
+    @apply bg-white
+ }
+ .usertable th{
+   @apply border text-base font-medium 
+ }
+.usertable td {
+    @apply border border-gray-300 text-base text-center p-2 shadow-md;
+}
+
+/** scrollbar hidden**/
+.scrollbar-none::-webkit-scrollbar{
+    display: none;
+
+}
+
+ /* toast postion  */
+ .custom-toast-position
+ {
+  top: 80px !important;
+ }
